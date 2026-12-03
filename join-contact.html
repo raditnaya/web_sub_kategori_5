@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pendaftaran & Kontak - ProNet</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="index.html" class="nav-logo">Pro<span>Net</span></a>
+        <ul class="nav-menu">
+          <li><a href="index.html" class="nav-link">Beranda</a></li>
+          <li><a href="freelancers.html" class="nav-link">Cari Freelancer</a></li>
+          <li><a href="projects.html" class="nav-link">Proyek & Lowongan</a></li>
+          <li><a href="networking.html" class="nav-link">Networking & Event</a></li>
+          <li><a href="join-contact.html" class="nav-link active">Gabung & Kontak</a></li>
+        </ul>
+        <div class="nav-actions">
+          <a href="projects.html" class="btn btn-outline">Pasang Lowongan</a>
+          <a href="join-contact.html" class="btn btn-primary">Daftar Talenta</a>
+        </div>
+        <div class="hamburger"><span></span><span></span><span></span></div>
+      </div>
+    </nav>
+
+    <div class="container section-padding" style="max-width: 800px">
+      <!-- Tab Role Selection -->
+      <div class="tab-container">
+        <button class="tab-btn active" data-role="hire">Saya Ingin Merekrut</button>
+        <button class="tab-btn" data-role="work">Saya Ingin Bekerja</button>
+      </div>
+
+      <!-- Registration Form -->
+      <div style="background: var(--white); padding: 2rem; border-radius: var(--radius-md); border: 1px solid var(--border-gray); margin-bottom: 3rem">
+        <h3 style="color: var(--primary-navy); margin-bottom: 1.5rem" id="form-title">Formulir Pendaftaran Akun</h3>
+        <form id="contactForm">
+          <input type="hidden" id="selected-role" value="hire" />
+
+          <div class="form-group">
+            <label>Nama Lengkap</label>
+            <input type="text" class="form-control" placeholder="Masukkan nama Anda" required />
+          </div>
+
+          <div class="form-group">
+            <label>Alamat Email</label>
+            <input type="email" class="form-control" placeholder="email@contoh.com" required />
+          </div>
+
+          <div class="form-group">
+            <label>Subjek / Peran Utama</label>
+            <input type="text" class="form-control" placeholder="Misal: Perusahaan / UI UX Designer" required />
+          </div>
+
+          <div class="form-group">
+            <label>Pesan / Detail Ringkas</label>
+            <textarea class="form-control" rows="4" placeholder="Tuliskan kebutuhan atau keahlian utama Anda..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%">Kirim & Kirim Pendaftaran</button>
+        </form>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <h3 style="color: var(--primary-navy); margin-bottom: 1rem; text-align: center">Pertanyaan Umum (FAQ)</h3>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Bagaimana sistem jaminan keamanan pembayaran di ProNet?</span>
+          <span>▼</span>
+        </div>
+        <div class="accordion-body">ProNet menggunakan sistem Escrow (Rekening Bersama). Dana dari klien ditahan dengan aman dan baru ditransfer ke freelancer setelah pekerjaan diverifikasi dan disetujui.</div>
+      </div>
+
+      <div class="accordion-item">
+        <div class="accordion-header">
+          <span>Bagaimana cara kerja verifikasi profil freelancer?</span>
+          <span>▼</span>
+        </div>
+        <div class="accordion-body">Tim verifikasi ProNet melakukan pemeriksaan kartu identitas, tautan portofolio, serta verifikasi keahlian manual sebelum lencana status 'Verified Talent' diberikan.</div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-bottom">&copy; 2026 ProNet Platform. Hak Cipta Dilindungi Undang-Undang.</div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>

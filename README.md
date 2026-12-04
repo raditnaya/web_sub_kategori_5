@@ -1,16 +1,16 @@
 # ProNet - Platform Direktori Freelancer & Komunitas Profesional
 
-ProNet adalah platform berbasis web _multipage_ yang dirancang untuk menghubungkan talenta independen (freelancer) dengan perusahaan atau klien yang membutuhkan keahlian profesional. Platform ini menyediakan direktori freelancer, papan lowongan proyek _open-bidding_, serta ruang _networking_ komunitas.
+ProNet adalah platform berbasis web *multipage* murni yang dirancang untuk menghubungkan talenta independen (freelancer) dengan perusahaan atau klien yang membutuhkan keahlian profesional. Platform ini menyediakan direktori freelancer, papan lowongan proyek *open-bidding*, serta ruang *networking* komunitas.
 
 ---
 
 ## 🛠️ Arsitektur & Teknologi
 
-Proyek ini dibuat menggunakan standar web murni (Vanilla Web) tanpa _framework_ atau _library_ eksternal untuk memastikan performa tinggi dan kemudahan pemeliharaan:
+Proyek ini dibuat menggunakan standar web murni (Vanilla Web) tanpa *framework* atau *library* eksternal untuk memastikan performa tinggi dan kemudahan pemeliharaan:
 
-- **HTML5 Semantik**: Struktur dokumen bersih menggunakan elemen semantik (`<nav>`, `<header>`, `<main>`, `<aside>`, `<section>`, `<footer>`).
-- **CSS Murni (Vanilla CSS)**: Penataan tata letak menggunakan CSS Flexbox dan Grid System yang responsif.
-- **JavaScript Murni (Vanilla JS)**: Pengolahan interaktivitas navigasi, tab pendaftaran, dan akordeon FAQ secara modular.
+* **HTML5 Semantik**: Struktur dokumen menggunakan elemen semantik (`<nav>`, `<header>`, `<main>`, `<aside>`, `<section>`, `<footer>`).
+* **CSS Murni (Vanilla CSS)**: Penataan tata letak Flexbox, Grid System, dan *Sticky Footer Flex Layout* agar footer tetap di bagian paling bawah layar walaupun konten kosong.
+* **JavaScript Murni (Vanilla JS)**: Pengolahan interaktivitas pencarian real-time, pengubahan status tombol, penambahan jumlah anggota grup secara otomatis, serta sistem notifikasi *toast*.
 
 ---
 
@@ -26,8 +26,7 @@ pronet-platform/
 ├── join-contact.html     # Form registrasi peran & FAQ
 │
 ├── css/
-│   └── style.css         # Styling global, navbar, layout, & media queries
+│   └── style.css         # Styling global, navbar, layout, sticky footer, & media queries
 │
 └── js/
-    └── main.js           # Script global (hamburger menu, tabs, accordion, form)
-```
+    └── main.js           # Script global (hamburger menu, tabs, counter anggota, search & filter)

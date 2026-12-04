@@ -1,102 +1,110 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Papan Proyek & Lowongan - ProNet</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <!-- Navbar -->
-    <nav class="navbar">
-      <div class="container nav-container">
-        <a href="index.html" class="nav-logo">Pro<span>Net</span></a>
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Beranda</a></li>
-          <li><a href="freelancers.html" class="nav-link">Cari Freelancer</a></li>
-          <li><a href="projects.html" class="nav-link active">Proyek & Lowongan</a></li>
-          <li><a href="networking.html" class="nav-link">Networking & Event</a></li>
-          <li><a href="join-contact.html" class="nav-link">Gabung & Kontak</a></li>
-        </ul>
-        <div class="nav-actions">
-          <a href="projects.html" class="btn btn-outline">Pasang Lowongan</a>
-          <a href="join-contact.html" class="btn btn-primary">Daftar Talenta</a>
-        </div>
-        <div class="hamburger"><span></span><span></span><span></span></div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Papan Proyek & Lowongan - ProNet</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">Pro<span>Net</span></a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Beranda</a></li>
+        <li><a href="freelancers.html" class="nav-link">Cari Freelancer</a></li>
+        <li><a href="projects.html" class="nav-link active">Proyek & Lowongan</a></li>
+        <li><a href="networking.html" class="nav-link">Networking & Event</a></li>
+        <li><a href="join-contact.html" class="nav-link">Gabung & Kontak</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="projects.html" class="btn btn-outline">Pasang Lowongan</a>
+        <a href="join-contact.html" class="btn btn-primary">Daftar Talenta</a>
       </div>
-    </nav>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
 
-    <div class="container section-padding">
-      <h2 style="color: var(--primary-navy); margin-bottom: 1.5rem">Papan Proyek Open-Bidding</h2>
+  <div class="container section-padding">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem;">
+      <h2 style="color: var(--primary-navy);">Papan Proyek Open-Bidding</h2>
+      <input type="text" id="projectSearchInput" class="form-control" placeholder="Cari nama proyek atau skill..." style="max-width: 300px;">
+    </div>
 
-      <!-- Job Item 1 -->
-      <div class="job-card">
-        <div class="job-info">
-          <h3>Redesign Redesign Mobile App E-Commerce</h3>
-          <p style="color: var(--slate-gray); font-size: 0.9rem">PT Tech Inovasi Indonesia</p>
-          <div class="job-meta">
-            <span>💰 Est. Budget: Rp 15.000.000</span>
-            <span>⏳ Tenggat: 14 Hari</span>
-            <span>📍 Remote</span>
-          </div>
-          <div>
-            <span class="tag">Figma</span>
-            <span class="tag">Mobile Design</span>
-            <span class="tag">Prototyping</span>
-          </div>
+    <!-- Job Item 1 -->
+    <div class="job-card">
+      <div class="job-info">
+        <h3>Redesign Mobile App E-Commerce</h3>
+        <p style="color: var(--slate-gray); font-size: 0.9rem;">PT Tech Inovasi Indonesia</p>
+        <div class="job-meta">
+          <span>💰 Est. Budget: Rp 15.000.000</span>
+          <span>⏳ Tenggat: 14 Hari</span>
+          <span>📍 Remote</span>
         </div>
         <div>
-          <button class="btn btn-primary">Kirim Penawaran</button>
+          <span class="tag">Figma</span>
+          <span class="tag">Mobile Design</span>
+          <span class="tag">Prototyping</span>
         </div>
       </div>
-
-      <!-- Job Item 2 -->
-      <div class="job-card">
-        <div class="job-info">
-          <h3>Pengembangan Web Portal Berita dengan Next.js</h3>
-          <p style="color: var(--slate-gray); font-size: 0.9rem">Media Digital Nusantara</p>
-          <div class="job-meta">
-            <span>💰 Est. Budget: Rp 25.000.000</span>
-            <span>⏳ Tenggat: 30 Hari</span>
-            <span>📍 Remote</span>
-          </div>
-          <div>
-            <span class="tag">Next.js</span>
-            <span class="tag">Tailwind CSS</span>
-            <span class="tag">API Integration</span>
-          </div>
-        </div>
-        <div>
-          <button class="btn btn-primary">Kirim Penawaran</button>
-        </div>
-      </div>
-
-      <!-- Job Item 3 -->
-      <div class="job-card">
-        <div class="job-info">
-          <h3>Penyusunan Copywriting Landing Page Produk Fintech</h3>
-          <p style="color: var(--slate-gray); font-size: 0.9rem">FinPay Global</p>
-          <div class="job-meta">
-            <span>💰 Est. Budget: Rp 5.000.000</span>
-            <span>⏳ Tenggat: 5 Hari</span>
-            <span>📍 Remote</span>
-          </div>
-          <div>
-            <span class="tag">Copywriting</span>
-            <span class="tag">Conversion Rate</span>
-          </div>
-        </div>
-        <div>
-          <button class="btn btn-primary">Kirim Penawaran</button>
-        </div>
+      <div>
+        <button class="btn btn-primary btn-submit-proposal">Kirim Penawaran</button>
       </div>
     </div>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container footer-bottom">&copy; 2026 ProNet Platform. Hak Cipta Dilindungi Undang-Undang.</div>
-    </footer>
+    <!-- Job Item 2 -->
+    <div class="job-card">
+      <div class="job-info">
+        <h3>Pengembangan Web Portal Berita dengan Next.js</h3>
+        <p style="color: var(--slate-gray); font-size: 0.9rem;">Media Digital Nusantara</p>
+        <div class="job-meta">
+          <span>💰 Est. Budget: Rp 25.000.000</span>
+          <span>⏳ Tenggat: 30 Hari</span>
+          <span>📍 Remote</span>
+        </div>
+        <div>
+          <span class="tag">Next.js</span>
+          <span class="tag">Tailwind CSS</span>
+          <span class="tag">API Integration</span>
+        </div>
+      </div>
+      <div>
+        <button class="btn btn-primary btn-submit-proposal">Kirim Penawaran</button>
+      </div>
+    </div>
 
-    <script src="js/main.js"></script>
-  </body>
+    <!-- Job Item 3 -->
+    <div class="job-card">
+      <div class="job-info">
+        <h3>Penyusunan Copywriting Landing Page Produk Fintech</h3>
+        <p style="color: var(--slate-gray); font-size: 0.9rem;">FinPay Global</p>
+        <div class="job-meta">
+          <span>💰 Est. Budget: Rp 5.000.000</span>
+          <span>⏳ Tenggat: 5 Hari</span>
+          <span>📍 Remote</span>
+        </div>
+        <div>
+          <span class="tag">Copywriting</span>
+          <span class="tag">Conversion Rate</span>
+        </div>
+      </div>
+      <div>
+        <button class="btn btn-primary btn-submit-proposal">Kirim Penawaran</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-bottom">
+      &copy; 2026 ProNet Platform. Hak Cipta Dilindungi Undang-Undang.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>

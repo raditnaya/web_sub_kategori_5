@@ -1,145 +1,144 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Direktori Freelancer - ProNet</title>
-    <link rel="stylesheet" href="css/style.css" />
-  </head>
-  <body>
-    <!-- Navbar -->
-    <nav class="navbar">
-      <div class="container nav-container">
-        <a href="index.html" class="nav-logo">Pro<span>Net</span></a>
-        <ul class="nav-menu">
-          <li><a href="index.html" class="nav-link">Beranda</a></li>
-          <li><a href="freelancers.html" class="nav-link active">Cari Freelancer</a></li>
-          <li><a href="projects.html" class="nav-link">Proyek & Lowongan</a></li>
-          <li><a href="networking.html" class="nav-link">Networking & Event</a></li>
-          <li><a href="join-contact.html" class="nav-link">Gabung & Kontak</a></li>
-        </ul>
-        <div class="nav-actions">
-          <a href="projects.html" class="btn btn-outline">Pasang Lowongan</a>
-          <a href="join-contact.html" class="btn btn-primary">Daftar Talenta</a>
-        </div>
-        <div class="hamburger"><span></span><span></span><span></span></div>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Direktori Freelancer - ProNet</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="nav-logo">Pro<span>Net</span></a>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Beranda</a></li>
+        <li><a href="freelancers.html" class="nav-link active">Cari Freelancer</a></li>
+        <li><a href="projects.html" class="nav-link">Proyek & Lowongan</a></li>
+        <li><a href="networking.html" class="nav-link">Networking & Event</a></li>
+        <li><a href="join-contact.html" class="nav-link">Gabung & Kontak</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="projects.html" class="btn btn-outline">Pasang Lowongan</a>
+        <a href="join-contact.html" class="btn btn-primary">Daftar Talenta</a>
       </div>
-    </nav>
-
-    <div class="container directory-layout">
-      <!-- Sidebar Filter -->
-      <aside class="filter-sidebar">
-        <h3 style="color: var(--primary-navy); margin-bottom: 1.5rem">Filter Talenta</h3>
-
-        <div class="filter-group">
-          <label>Kategori Keahlian</label>
-          <select>
-            <option>Semua Kategori</option>
-            <option>Web Development</option>
-            <option>UI/UX Design</option>
-            <option>Writing & Translation</option>
-            <option>Digital Marketing</option>
-          </select>
-        </div>
-
-        <div class="filter-group">
-          <label>Lokasi</label>
-          <select>
-            <option>Semua Lokasi</option>
-            <option>Jakarta</option>
-            <option>Bandung</option>
-            <option>Surabaya</option>
-            <option>Remote</option>
-          </select>
-        </div>
-
-        <div class="filter-group">
-          <label>Rating Minimal</label>
-          <select>
-            <option>Semua Rating</option>
-            <option>4.5 ke atas</option>
-            <option>4.0 ke atas</option>
-          </select>
-        </div>
-
-        <button class="btn btn-primary" style="width: 100%">Terapkan Filter</button>
-      </aside>
-
-      <!-- Grid Direktori -->
-      <main>
-        <h2 style="color: var(--primary-navy); margin-bottom: 1.5rem">Direktori Freelancer (1,240 Talenta)</h2>
-        <div class="grid-3">
-          <div class="freelancer-card">
-            <div class="card-header">
-              <div class="avatar">AR</div>
-              <div>
-                <h4 style="color: var(--primary-navy)">Ahmad Rizky</h4>
-                <span class="badge-available">Available</span>
-              </div>
-            </div>
-            <p style="color: var(--slate-gray); font-size: 0.9rem">Senior UI/UX Designer dengan 5+ tahun pengalaman.</p>
-            <div class="card-tags">
-              <span class="tag">Figma</span>
-              <span class="tag">Wireframing</span>
-            </div>
-            <div class="rate-info">
-              <span>Rp 250rb/jam</span>
-              <div>
-                <button class="btn btn-outline" style="color: var(--primary-navy); border-color: var(--border-gray); padding: 0.3rem 0.6rem">Kontak</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="freelancer-card">
-            <div class="card-header">
-              <div class="avatar">SR</div>
-              <div>
-                <h4 style="color: var(--primary-navy)">Siti Rahma</h4>
-                <span class="badge-available">Available</span>
-              </div>
-            </div>
-            <p style="color: var(--slate-gray); font-size: 0.9rem">Fullstack Web Developer ReactJS & Node.js.</p>
-            <div class="card-tags">
-              <span class="tag">React</span>
-              <span class="tag">Express</span>
-            </div>
-            <div class="rate-info">
-              <span>Rp 350rb/jam</span>
-              <div>
-                <button class="btn btn-outline" style="color: var(--primary-navy); border-color: var(--border-gray); padding: 0.3rem 0.6rem">Kontak</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="freelancer-card">
-            <div class="card-header">
-              <div class="avatar">BP</div>
-              <div>
-                <h4 style="color: var(--primary-navy)">Budi Pratama</h4>
-                <span class="badge-available">Available</span>
-              </div>
-            </div>
-            <p style="color: var(--slate-gray); font-size: 0.9rem">SEO Copywriter & Technical Writer.</p>
-            <div class="card-tags">
-              <span class="tag">SEO</span>
-              <span class="tag">Content</span>
-            </div>
-            <div class="rate-info">
-              <span>Rp 180rb/jam</span>
-              <div>
-                <button class="btn btn-outline" style="color: var(--primary-navy); border-color: var(--border-gray); padding: 0.3rem 0.6rem">Kontak</button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </main>
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
     </div>
+  </nav>
 
-    <!-- Footer -->
-    <footer class="footer">
-      <div class="container footer-bottom">&copy; 2026 ProNet Platform. Hak Cipta Dilindungi Undang-Undang.</div>
-    </footer>
+  <div class="container directory-layout">
+    <!-- Sidebar Filter -->
+    <aside class="filter-sidebar">
+      <h3 style="color:var(--primary-navy); margin-bottom: 1.5rem;">Filter Talenta</h3>
+      
+      <div class="filter-group">
+        <label>Pencarian Nama/Skill</label>
+        <input type="text" id="searchInput" class="form-control" placeholder="Cari..." style="width: 100%;">
+      </div>
 
-    <script src="js/main.js"></script>
-  </body>
+      <div class="filter-group">
+        <label>Kategori Keahlian</label>
+        <select id="filterCategory">
+          <option value="all">Semua Kategori</option>
+          <option value="webdev">Web Development</option>
+          <option value="design">UI/UX Design</option>
+          <option value="writing">Writing & SEO</option>
+          <option value="marketing">Digital Marketing</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <label>Rating Minimal</label>
+        <select id="filterRating">
+          <option value="all">Semua Rating</option>
+          <option value="4.5">4.5 ke atas</option>
+          <option value="4.8">4.8 ke atas</option>
+        </select>
+      </div>
+    </aside>
+
+    <!-- Grid Direktori -->
+    <main>
+      <h2 style="color: var(--primary-navy); margin-bottom: 1.5rem;">Direktori Freelancer</h2>
+      <div class="grid-3" id="freelanceGrid">
+        
+        <div class="freelancer-card" data-category="design" data-rating="4.9">
+          <div class="card-header">
+            <div class="avatar">AR</div>
+            <div>
+              <h4 style="color:var(--primary-navy)">Ahmad Rizky</h4>
+              <span class="badge-available">Available</span>
+            </div>
+          </div>
+          <p style="color: var(--slate-gray); font-size:0.9rem;">Senior UI/UX Designer dengan 5+ tahun pengalaman.</p>
+          <div class="card-tags">
+            <span class="tag">Figma</span>
+            <span class="tag">Wireframing</span>
+          </div>
+          <div class="rate-info">
+            <span>Rp 250rb/jam</span>
+            <div>
+              <button class="btn btn-outline btn-contact-talent" data-name="Ahmad Rizky" style="color:var(--primary-navy); border-color:var(--border-gray); padding:0.3rem 0.6rem;">Hubungi</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="freelancer-card" data-category="webdev" data-rating="5.0">
+          <div class="card-header">
+            <div class="avatar">SR</div>
+            <div>
+              <h4 style="color:var(--primary-navy)">Siti Rahma</h4>
+              <span class="badge-available">Available</span>
+            </div>
+          </div>
+          <p style="color: var(--slate-gray); font-size:0.9rem;">Fullstack Web Developer ReactJS & Node.js.</p>
+          <div class="card-tags">
+            <span class="tag">React</span>
+            <span class="tag">Express</span>
+          </div>
+          <div class="rate-info">
+            <span>Rp 350rb/jam</span>
+            <div>
+              <button class="btn btn-outline btn-contact-talent" data-name="Siti Rahma" style="color:var(--primary-navy); border-color:var(--border-gray); padding:0.3rem 0.6rem;">Hubungi</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="freelancer-card" data-category="writing" data-rating="4.8">
+          <div class="card-header">
+            <div class="avatar">BP</div>
+            <div>
+              <h4 style="color:var(--primary-navy)">Budi Pratama</h4>
+              <span class="badge-available">Available</span>
+            </div>
+          </div>
+          <p style="color: var(--slate-gray); font-size:0.9rem;">SEO Copywriter & Technical Writer.</p>
+          <div class="card-tags">
+            <span class="tag">SEO</span>
+            <span class="tag">Content</span>
+          </div>
+          <div class="rate-info">
+            <span>Rp 180rb/jam</span>
+            <div>
+              <button class="btn btn-outline btn-contact-talent" data-name="Budi Pratama" style="color:var(--primary-navy); border-color:var(--border-gray); padding:0.3rem 0.6rem;">Hubungi</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-bottom">
+      &copy; 2026 ProNet Platform. Hak Cipta Dilindungi Undang-Undang.
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
 </html>
